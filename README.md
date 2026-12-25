@@ -131,12 +131,3 @@ python -m unittest discover -s tests -v
 ```
 
 ---
-
-## Bảo mật & Quyền riêng tư
-
-File `.gitignore` đã được cấu hình để loại trừ các thông tin nhạy cảm và file tạm cục bộ khỏi Git:
-- Preset và danh sách proxy cá nhân: `presets.json`, `*.txt` (trừ `requirements.txt`), `*.csv`, `*.xml`, `.env`, `.env.*`, `backups/`
-- File build và thực thi: `build/`, `dist/`, `*.exe`, `*.spec`, `*.log`
-- Cache Python & cấu hình IDE/OS: `__pycache__/`, `*.pyc`, `.venv/`, `.vscode/`, `.idea/`, `Thumbs.db`, `.DS_Store`
-
-Toàn bộ dữ liệu test trong `tests/test_socksdroid_core.py` chỉ sử dụng địa chỉ/tài khoản giả lập (chuẩn RFC 5737 / `example.com`).
